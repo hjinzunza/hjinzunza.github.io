@@ -1,0 +1,329 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background-image: url("fondo.jpg");
+
+    background-size: 120% auto;
+
+    background-position: left center;
+
+    background-attachment: fixed;
+
+    animation: moverFondo 8s infinite alternate;
+}
+
+
+@keyframes moverFondo {
+
+    0% {
+        background-position: left center;
+    }
+
+    100% {
+        background-position: right center;
+    }
+
+}
+
+
+.contenedor {
+
+    width: 500%;
+
+    max-width: 1000px;
+
+    margin: 40px auto;
+
+    text-align: center;
+}
+
+
+.foto {
+
+    width: 400px;
+
+    height: 400px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 4px solid black;
+
+    margin-bottom: 15px;
+}
+
+
+.nombre {
+
+    color: rgb(5, 5, 5);
+
+    font-size: 50px;
+
+    margin: 0px;
+}
+
+
+h1 {
+
+    color: rgb(8, 8, 8);
+
+    font-size: 30px;
+
+    margin: 0px;
+}
+
+
+/* BOTONES */
+
+.menu {
+
+    display: flex;
+
+    flex-direction: row;
+
+    justify-content: center;
+
+    align-items: flex-start;
+
+    gap: 15px;
+
+    margin-top: 0;
+
+    margin-bottom: 20px;
+
+    padding: 10px;
+
+    background-color: rgba(0, 0, 0, 0.5);
+
+    border-radius: 10px;
+
+    overflow: visible;
+
+    position: fixed;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    top: 40px;
+
+    z-index: 20;
+}
+
+
+button {
+
+    padding: 20px 35px;
+
+    background-color: rgb(0, 0, 0);
+
+    color: rgb(226, 208, 5);
+
+    font-size: 24px;
+
+    border: 1px solid white;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+}
+
+
+button:hover {
+
+    background-color: rgb(112, 1, 1);
+
+    transform: scale(1.05);
+}
+
+
+.informacion {
+
+    display: none;
+
+    background-color: rgba(1, 1, 1, 0.93);
+
+    color: rgb(224, 180, 2);
+
+    text-align: left;
+
+    padding: 25px;
+
+    margin: 0;
+
+    width: 400px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+
+    position: relative;
+
+    z-index: 30;
+}
+
+
+.informacion h2 {
+
+    color: rgb(0, 55, 73);
+
+    font-size: 25px;
+}
+
+
+.informacion p {
+
+    font-size: 18px;
+
+    line-height: 1.6;
+}
+
+
+.encabezado {
+
+    position: relative;
+
+    min-height: 800px;
+}
+
+
+/* FOTO */
+
+.foto-henry {
+
+    position: absolute;
+
+    left: 50%;
+
+    top: 100px;
+
+    transform: translateX(-50%);
+
+    text-align: center;
+
+    z-index: 5;
+}
+
+
+/* BOTONES NORMALES */
+
+.boton-info {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 15px;
+
+    position: relative;
+}
+
+
+.boton-info .informacion {
+
+    display: none;
+
+    position: absolute;
+
+    left: 0;
+
+    top: 100%;
+
+    margin-top: 15px;
+}
+
+
+.boton-info:hover .informacion {
+
+    display: block;
+}
+
+
+/* HENRY */
+
+.boton-henry {
+
+    position: relative;
+
+    text-align: center;
+
+    z-index: 40;
+}
+
+
+.boton-henry .informacion {
+
+    display: none;
+
+    position: absolute;
+
+    left: 50%;
+
+    top: 100%;
+
+    transform: translateX(-50%);
+
+    margin-top: 15px;
+}
+
+
+.boton-henry:hover .informacion {
+
+    display: block;
+}
+
+
+/* TAMAÑO ESPECIAL DE HENRY */
+
+.boton-henry button {
+
+    padding: 20px 40px;
+
+    font-size: 20px;
+}
+
+.boton-info:last-child .informacion {
+    left: auto;
+    right: 0;
+}
+@media (max-width: 1400px) {
+
+    .menu {
+        gap: 8px;
+    }
+
+    .menu button {
+        padding: 15px 20px;
+        font-size: 19px;
+    }
+
+    .boton-henry button {
+        padding: 15px 20px;
+        font-size: 20px;
+    }
+
+    .foto {
+        width: 300px;
+        height: 300px;
+    }
+
+}
+.boton-musica {
+    position: relative;
+    top: -17px;
+    padding: 20px 20px;
+    font-size: 20px;
+}
+/* Oscurecer las dos imágenes */
+.foto {
+    filter: brightness(70%);
+}
+
+body {
+    background-blend-mode: multiply;
+    background-color: rgba(0, 0, 0, 0.60);
+}
